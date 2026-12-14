@@ -16,7 +16,7 @@ HTML responses produced by `turbowarp-http-server` and `turbowarp-html`.
 [**Open the demo in TurboWarp Editor**](https://turbowarp.org/editor?project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-react-islands%2Fsamples%2Fdescribe-counter-island.sb3) · [Download the SB3](https://kubohiroya.github.io/turbowarp-react-islands/samples/describe-counter-island.sb3)
 
 Choose **Allow** and click the green flag.
-Three checks become true; full JSON and HTML remain in variables. This demo generates declarations only; it does not render or hydrate React. The module path is a registration string and is not fetched. No React runtime, HTTP host, or external bundle is required.
+Three checks become true; the full JSON descriptor, HTML and component registry remain in variables. This demo generates declarations only; it does not render or hydrate React. The module path is a registration string and is not fetched. No React runtime, HTTP host, or external bundle is required.
 
 
 
@@ -175,6 +175,9 @@ TurboWarp extension source
   -> vite-plugin-turbowarp-extension
   -> dist/turbowarp-react-islands.js
 ```
+
+React and MUI components are written as an ordinary TypeScript/React project. The block side
+concentrates on the declarative connection surface: component names, mount IDs and JSON props.
 
 See [the architecture document](docs/architecture.md) and the
 [JSON Schema](schemas/extension-manifest.schema.json) for the manifest contract.
