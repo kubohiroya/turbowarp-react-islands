@@ -97,6 +97,28 @@ TurboWarp extension source
 
 React componentやMUI componentは通常のTypeScript/Reactプロジェクトとして書きます。ブロック側は、component名、mount ID、JSON propsといった宣言的な接続面に集中します。
 
+## islandのHTMLと `/island` ライブラリー入口
+
+`React island HTML` ブロックと `renderReactIslandHtml` は、次の断片を作ります。ブラウザー側のbundleは `[data-tw-react-island]` でislandを探し、子のscriptからpropsを読みます。
+
+```html
+<div id="counter-root" data-tw-react-island="Counter"><script type="application/json" data-tw-react-props>{"initialCount":0}</script></div>
+```
+
+props中の `<` は `\u003c` と書くため、propsの値でscriptタグを閉じることはできません。属性値はHTMLエスケープします。
+
+同じ補助関数は、TurboWarpなしで `@kubohiroya/turbowarp-react-islands/island` からも使えます。
+
+| 公開名 | 内容 |
+|---|---|
+| `createReactIslandDescriptor({component, mountId, props})` | `react-island` descriptor（`version: 1`）を作る。`props` の既定は `{}` |
+| `serializeReactIslandDescriptor(descriptor)` | descriptorをJSON文字列にする。`React island` ブロックの戻り値と同じ |
+| `renderReactIslandHtml(descriptor)` | 上のHTML断片 |
+| `parsePropsJson(text)` | propsのオブジェクトを読む。空文字列は `{}`、JSONオブジェクト以外は `TypeError` |
+| `ComponentRegistry` | `register(component, module)`・`list()`（名前順）・`toJSON()`。同じ名前を登録し直すと置き換わる |
+
+component名は大文字で始まり、英数字が続きます。`.`・`:`・`/`・`-` でつなげられます（例: `Counter`、`Charts.Bar`）。mount IDは英字で始まり、英数字・`_`・`-` を使えます。名前とIDはtrimされ、不正なものは `TypeError` です。module指定は空にできません。
+
 ## 限界
 
 - このパッケージ自体はReact、React DOM、MUI、利用者のcomponentをbundleしません。

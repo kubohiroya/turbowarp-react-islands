@@ -128,6 +128,28 @@ Returns the registered React component registry as JSON.
 
 <!-- END GENERATED BLOCKS -->
 
+## Island HTML and the `/island` library entry
+
+The `React island HTML` block, and `renderReactIslandHtml`, produce this fragment. The browser bundle finds islands with `[data-tw-react-island]` and reads the props from the child script:
+
+```html
+<div id="counter-root" data-tw-react-island="Counter"><script type="application/json" data-tw-react-props>{"initialCount":0}</script></div>
+```
+
+`<` in the props is written as `\u003c`, so a prop value cannot close the script tag. Attribute values are HTML-escaped.
+
+The same helpers are available without TurboWarp from `@kubohiroya/turbowarp-react-islands/island`:
+
+| Export | Purpose |
+|---|---|
+| `createReactIslandDescriptor({component, mountId, props})` | The `react-island` descriptor (`version: 1`); `props` defaults to `{}` |
+| `serializeReactIslandDescriptor(descriptor)` | The descriptor as JSON text, as the `React island` block reports it |
+| `renderReactIslandHtml(descriptor)` | The HTML fragment above |
+| `parsePropsJson(text)` | Parses a props object; empty text gives `{}`, and anything other than a JSON object throws `TypeError` |
+| `ComponentRegistry` | `register(component, module)`, `list()` (sorted by name) and `toJSON()`; registering a name again replaces it |
+
+A component name starts with an uppercase letter and may continue with letters and digits, joined by `.`, `:`, `/` or `-` (for example `Counter` or `Charts.Bar`). A mount ID starts with a letter and uses letters, digits, `_` and `-`. Names and IDs are trimmed; an invalid one throws `TypeError`, and a module specifier must not be empty.
+
 ## Build integration
 
 ```text
