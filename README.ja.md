@@ -37,7 +37,7 @@ MVPでは、TurboWarp内でReactを実行しきることはしません。まず
 ## インストール
 
 ```bash
-pnpm add --save-exact @kubohiroya/turbowarp-react-islands@0.9.4
+pnpm add --save-exact @kubohiroya/turbowarp-react-islands@0.9.5
 ```
 
 ## できること
