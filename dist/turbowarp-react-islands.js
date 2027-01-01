@@ -4,7 +4,7 @@
 // By: Hiroya Kubo
 // License: MPL-2.0
 // Unsandboxed: optional
-// Version: 0.9.5
+// Version: 0.9.6
 // Package: @kubohiroya/turbowarp-react-islands
 // Repository: https://github.com/kubohiroya/turbowarp-react-islands
 
