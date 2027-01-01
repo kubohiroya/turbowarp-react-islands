@@ -62,8 +62,13 @@ export function registerSourceEditors(scratch: unknown, definitions: readonly So
   };
   const restoreAfterProjectLoad = () => {
     if (!active || !released) return;
-    register();
-    released = false;
+    try {
+      register();
+      released = false;
+    } catch (error) {
+      // The VM emits PROJECT_LOADED while it loads the project, so throwing here would fail that load.
+      console.error('Source editors were not registered again:', error);
+    }
   };
   const dispose = () => {
     if (!active) return;
