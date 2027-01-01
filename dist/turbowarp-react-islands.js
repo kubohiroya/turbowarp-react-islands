@@ -9917,8 +9917,12 @@ function registerSourceEditors(scratch, definitions) {
 	};
 	const restoreAfterProjectLoad = () => {
 		if (!active || !released) return;
-		register();
-		released = false;
+		try {
+			register();
+			released = false;
+		} catch (error) {
+			console.error("Source editors were not registered again:", error);
+		}
 	};
 	const dispose = () => {
 		if (!active) return;
