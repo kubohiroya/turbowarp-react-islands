@@ -1,5 +1,8 @@
+import type {SourceEditorOptions} from '@kubohiroya/turbowarp-extension-data-editor/schema';
 import {expect, it, vi} from 'vitest';
-import {registerSourceEditors} from '../src/source-editor.js';
+import {registerBlockEditors} from '@kubohiroya/turbowarp-extension-data-editor';
+const registerSourceEditors = (scratch: unknown, definitions: readonly SourceEditorOptions[]) =>
+  registerBlockEditors(scratch, (scratch as {vm?: {runtime?: unknown}}).vm?.runtime, {sourceEditors: () => definitions})?.dispose ?? (() => {});
 
 it('does not fail the project load when the editors cannot be registered again', () => {
   const listeners = new Map<string, Set<() => void>>();
