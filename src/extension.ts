@@ -1,5 +1,5 @@
 import {sourceEditorDefinitions} from './editor-schema.js';
-import {registerSourceEditors} from './source-editor.js';
+import {registerBlockEditors, type BlockEditorRegistration} from '@kubohiroya/turbowarp-extension-data-editor';
 import {extensionConfig} from './config';
 import definitions from './block-definitions.json';
 import {
@@ -29,9 +29,9 @@ interface BlockDefinition {
 const blockDefinitions = definitions.blocks as readonly BlockDefinition[];
 
 export class TurboWarpHttpServerReactExtension implements TurboWarpExtension {
-  private readonly unregisterSourceEditors: () => void;
-  public constructor() {this.unregisterSourceEditors = registerSourceEditors(Scratch, sourceEditorDefinitions);}
-  public dispose(): void {this.unregisterSourceEditors();}
+  private readonly sourceEditors: BlockEditorRegistration | undefined;
+  public constructor() {this.sourceEditors = registerBlockEditors(Scratch, Scratch.vm?.runtime, {sourceEditors: () => sourceEditorDefinitions});}
+  public dispose(): void {this.sourceEditors?.dispose();}
 
   private readonly registry = new ComponentRegistry();
 

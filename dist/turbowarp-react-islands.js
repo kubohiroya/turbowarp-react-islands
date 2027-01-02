@@ -4,7 +4,7 @@
 // By: Hiroya Kubo
 // License: MPL-2.0
 // Unsandboxed: optional
-// Version: 0.9.6
+// Version: 0.9.7
 // Package: @kubohiroya/turbowarp-react-islands
 // Repository: https://github.com/kubohiroya/turbowarp-react-islands
 
@@ -51,19 +51,6 @@ var __toESM = (mod, isNodeMode, target) => (target = mod != null ? __create(__ge
 	enumerable: true
 }) : target, mod));
 var __toCommonJS = (mod) => __hasOwnProp.call(mod, "module.exports") ? mod["module.exports"] : __copyProps(__defProp({}, "__esModule", { value: true }), mod);
-//#endregion
-//#region src/config.ts
-var extensionConfig = {
-	id: "kubohiroyareactislands",
-	slug: "turbowarp-react-islands",
-	name: "TurboWarp React Islands",
-	description: "Describe React islands from TurboWarp blocks for turbowarp-http-server HTML responses.",
-	author: "Hiroya Kubo",
-	license: "MPL-2.0",
-	unsandboxed: "optional",
-	docsURI: "https://kubohiroya.github.io/turbowarp-react-islands/",
-	blockIconURI: "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+PHBhdGggZD0iTTI4LjAgMjcuMEwyOC4wIDUuME0yOC4wIDI3LjBMNDMuNiAxMS40TTI4LjAgMjcuMEw1MC4wIDI3LjBNMjguMCAyNy4wTDQzLjYgNDIuNk0yOC4wIDI3LjBMMjguMCA0OS4wTTI4LjAgMjcuMEwxMi40IDQyLjZNMjguMCAyNy4wTDYuMCAyNy4wTTI4LjAgMjcuMEwxMi40IDExLjQiIHN0cm9rZT0iIzI1NjNFQiIgc3Ryb2tlLXdpZHRoPSIxLjA0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMjguMCAxMC4wTDQwLjAgMTUuMEw0NS4wIDI3LjBMNDAuMCAzOS4wTDI4LjAgNDQuMEwxNi4wIDM5LjBMMTEuMCAyNy4wTDE2LjAgMTUuMFoiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI1NjNFQiIgc3Ryb2tlLXdpZHRoPSIxLjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMjIuNSAyMWgxMS41bDcgN3YxNC41YTIgMiAwIDAgMS0yIDJIMjIuNWEyIDIgMCAwIDEtMi0yVjIzYTIgMiAwIDAgMSAyLTJ6IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMxNjMwNUMiIHN0cm9rZS13aWR0aD0iMi40IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTM0IDIxdjdoNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTYzMDVDIiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjI0LjUiIHk9IjMwIiB3aWR0aD0iMTEuNSIgaGVpZ2h0PSI1LjUiIHJ4PSIyLjIiIGZpbGw9IiNGMkEzM0EiLz48cmVjdCB4PSIyNC41IiB5PSIzNy41IiB3aWR0aD0iNy41IiBoZWlnaHQ9IjUuNSIgcng9IjIuMiIgZmlsbD0iI0YyQTMzQSIvPjxwYXRoIGQ9Ik0xNCAwVjguMCIgc3Ryb2tlPSIjMTYzMDVDIiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTEyLjMgOC41TDYuMSA2LjlMMy4xIDIuOU0xNS43IDguNUwyMS45IDYuOUwyNC45IDIuOU0xMi4zIDEwLjBMNS40IDkuOUwyLjEgNi45TTE1LjcgMTAuMEwyMi42IDkuOUwyNS45IDYuOU0xMi4zIDExLjhMNS40IDExLjlMMi4xIDE0LjlNMTUuNyAxMS44TDIyLjYgMTEuOUwyNS45IDE0LjlNMTIuMyAxMy4zTDYuMSAxNC45TDMuMSAxOC45TTE1LjcgMTMuM0wyMS45IDE0LjlMMjQuOSAxOC45IiBmaWxsPSJub25lIiBzdHJva2U9IiMxNjMwNUMiIHN0cm9rZS13aWR0aD0iMS4wNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iMTQiIGN5PSIxMC45IiByPSIzLjQiIGZpbGw9IiMxNjMwNUMiLz48Y2lyY2xlIGN4PSIxNCIgY3k9IjE1LjEiIHI9IjIuMyIgZmlsbD0iIzE2MzA1QyIvPjwvc3ZnPg=="
-};
 //#endregion
 //#region node_modules/.pnpm/ajv@8.20.0/node_modules/ajv/dist/compile/codegen/code.js
 var require_code$1 = /* @__PURE__ */ __commonJSMin(((exports) => {
@@ -9262,7 +9249,7 @@ var require_fast_uri = /* @__PURE__ */ __commonJSMin(((exports, module) => {
 	module.exports.fastUri = fastUri;
 }));
 //#endregion
-//#region node_modules/.pnpm/@kubohiroya+turbowarp-extension-data-editor@0.11.5_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/@kubohiroya/turbowarp-extension-data-editor/dist/schema-json.js
+//#region node_modules/.pnpm/@kubohiroya+turbowarp-extension-data-editor@0.13.12_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/@kubohiroya/turbowarp-extension-data-editor/dist/schema-json.js
 var JsonSnapshotError = class extends Error {
 	constructor(kind, dataPath) {
 		super("JSON snapshot failed.");
@@ -9324,7 +9311,7 @@ function isJsonRecord(value) {
 	return value !== null && typeof value === "object" && !Array.isArray(value);
 }
 //#endregion
-//#region node_modules/.pnpm/@kubohiroya+turbowarp-extension-data-editor@0.11.5_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/@kubohiroya/turbowarp-extension-data-editor/dist/schema-engine.js
+//#region node_modules/.pnpm/@kubohiroya+turbowarp-extension-data-editor@0.13.12_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/@kubohiroya/turbowarp-extension-data-editor/dist/schema-engine.js
 var import_ajv = require_ajv();
 var import__2020 = require__2020();
 var import_dist = /* @__PURE__ */ __toESM(require_dist(), 1);
@@ -9670,7 +9657,7 @@ function compileSchemaBundle(input) {
 	}
 }
 //#endregion
-//#region node_modules/.pnpm/@kubohiroya+turbowarp-extension-data-editor@0.11.5_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/@kubohiroya/turbowarp-extension-data-editor/dist/schema-compose.js
+//#region node_modules/.pnpm/@kubohiroya+turbowarp-extension-data-editor@0.13.12_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/@kubohiroya/turbowarp-extension-data-editor/dist/schema-compose.js
 function deepFreeze(value) {
 	if (value !== null && typeof value === "object") {
 		Object.values(value).forEach(deepFreeze);
@@ -9788,8 +9775,9 @@ function validateSchemaInput(compiled, data, options) {
 	}
 }
 //#endregion
-//#region src/source-editor.ts
-function canonicalBundle(ownerId, contractId, document, ownerSource) {
+//#region node_modules/.pnpm/@kubohiroya+turbowarp-extension-data-editor@0.13.12_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/@kubohiroya/turbowarp-extension-data-editor/dist/source-binding.js
+/** Describes a 2020-12 schema that an extension keeps in `schemas/`. */
+function extensionSchemaBundle({ ownerId, contractId, document, ownerSource }) {
 	const source = {
 		repository: ownerId,
 		path: `schemas/${contractId}.schema.json`
@@ -9803,7 +9791,7 @@ function canonicalBundle(ownerId, contractId, document, ownerSource) {
 		},
 		dialect: "2020-12",
 		root: {
-			retrievalUri: `https://kubohiroya.github.io/${ownerId}/schemas/${contractId}.schema.json`,
+			retrievalUri: `https://kubohiroya.github.io/${ownerId}/${source.path}`,
 			document,
 			artifact: {
 				role: "canonical-schema",
@@ -9822,24 +9810,28 @@ function canonicalBundle(ownerId, contractId, document, ownerSource) {
 		}
 	};
 }
-function sourceBinding(argument, bundle, read, check = read, format = "json", uiSchema) {
-	const compiled = compileSchemaBundle(bundle);
+/**
+* A source argument of one format: it must be readable, fit the schema and pass the extension's own
+* check. What the extension throws never reaches the diagnostics.
+*/
+function sourceTextBinding(options) {
+	const { argument, schemaBundle, read, check = read, format = "json", uiSchema } = options;
+	const compiled = compileSchemaBundle(schemaBundle);
+	const variantId = "default";
 	return {
 		argument,
 		variants: [{
-			variantId: "default",
+			variantId,
 			format,
-			schemaBundle: bundle,
+			schemaBundle,
 			...uiSchema ? { uiSchema } : {}
 		}],
-		decode(source) {
-			return {
-				source,
-				format,
-				variantId: "default",
-				data: read(source)
-			};
-		},
+		decode: (source) => ({
+			source,
+			format,
+			variantId,
+			data: read(source)
+		}),
 		validateSource(source, context) {
 			if (compiled.kind !== "compiled") return {
 				source,
@@ -9861,7 +9853,7 @@ function sourceBinding(argument, bundle, read, check = read, format = "json", ui
 									kind: "valid",
 									issues: []
 								};
-							} catch {
+							} catch (_a) {
 								return {
 									kind: "invalid",
 									issues: [{
@@ -9873,7 +9865,7 @@ function sourceBinding(argument, bundle, read, check = read, format = "json", ui
 						}
 					})
 				};
-			} catch {
+			} catch (_a) {
 				return {
 					source,
 					result: {
@@ -9885,62 +9877,19 @@ function sourceBinding(argument, bundle, read, check = read, format = "json", ui
 		}
 	};
 }
-/**
-* The optional capability keeps legacy hosts and the startup flag safely inactive.
-* Every project load disposes the runtime, which releases the registrations, but the extension
-* stays loaded for the next project, so they are registered again once that project has loaded.
-* Only the returned owner dispose is final.
-*/
-function registerSourceEditors(scratch, definitions) {
-	const host = scratch;
-	const api = host.gui?.blockEditors;
-	if (api?.apiVersion !== 1 || typeof api.registerSourceEditor !== "function") return () => {};
-	const runtime = host.vm?.runtime;
-	const removers = [];
-	let active = true;
-	let released = false;
-	const release = () => {
-		for (const remove of removers.splice(0).reverse()) remove();
-	};
-	const register = () => {
-		try {
-			for (const definition of definitions) removers.push(api.registerSourceEditor.call(api, definition));
-		} catch (error) {
-			release();
-			throw error;
-		}
-	};
-	const releaseForProjectLoad = () => {
-		if (!active || released) return;
-		released = true;
-		release();
-	};
-	const restoreAfterProjectLoad = () => {
-		if (!active || !released) return;
-		try {
-			register();
-			released = false;
-		} catch (error) {
-			console.error("Source editors were not registered again:", error);
-		}
-	};
-	const dispose = () => {
-		if (!active) return;
-		active = false;
-		runtime?.off?.("RUNTIME_DISPOSED", releaseForProjectLoad);
-		runtime?.off?.("PROJECT_LOADED", restoreAfterProjectLoad);
-		release();
-	};
-	try {
-		register();
-		runtime?.on?.("RUNTIME_DISPOSED", releaseForProjectLoad);
-		runtime?.on?.("PROJECT_LOADED", restoreAfterProjectLoad);
-	} catch (error) {
-		dispose();
-		throw error;
-	}
-	return dispose;
-}
+//#endregion
+//#region src/config.ts
+var extensionConfig = {
+	id: "kubohiroyareactislands",
+	slug: "turbowarp-react-islands",
+	name: "TurboWarp React Islands",
+	description: "Describe React islands from TurboWarp blocks for turbowarp-http-server HTML responses.",
+	author: "Hiroya Kubo",
+	license: "MPL-2.0",
+	unsandboxed: "optional",
+	docsURI: "https://kubohiroya.github.io/turbowarp-react-islands/",
+	blockIconURI: "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+PHBhdGggZD0iTTI4LjAgMjcuMEwyOC4wIDUuME0yOC4wIDI3LjBMNDMuNiAxMS40TTI4LjAgMjcuMEw1MC4wIDI3LjBNMjguMCAyNy4wTDQzLjYgNDIuNk0yOC4wIDI3LjBMMjguMCA0OS4wTTI4LjAgMjcuMEwxMi40IDQyLjZNMjguMCAyNy4wTDYuMCAyNy4wTTI4LjAgMjcuMEwxMi40IDExLjQiIHN0cm9rZT0iIzI1NjNFQiIgc3Ryb2tlLXdpZHRoPSIxLjA0IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48cGF0aCBkPSJNMjguMCAxMC4wTDQwLjAgMTUuMEw0NS4wIDI3LjBMNDAuMCAzOS4wTDI4LjAgNDQuMEwxNi4wIDM5LjBMMTEuMCAyNy4wTDE2LjAgMTUuMFoiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzI1NjNFQiIgc3Ryb2tlLXdpZHRoPSIxLjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48cGF0aCBkPSJNMjIuNSAyMWgxMS41bDcgN3YxNC41YTIgMiAwIDAgMS0yIDJIMjIuNWEyIDIgMCAwIDEtMi0yVjIzYTIgMiAwIDAgMSAyLTJ6IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMxNjMwNUMiIHN0cm9rZS13aWR0aD0iMi40IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTM0IDIxdjdoNyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMTYzMDVDIiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxyZWN0IHg9IjI0LjUiIHk9IjMwIiB3aWR0aD0iMTEuNSIgaGVpZ2h0PSI1LjUiIHJ4PSIyLjIiIGZpbGw9IiNGMkEzM0EiLz48cmVjdCB4PSIyNC41IiB5PSIzNy41IiB3aWR0aD0iNy41IiBoZWlnaHQ9IjUuNSIgcng9IjIuMiIgZmlsbD0iI0YyQTMzQSIvPjxwYXRoIGQ9Ik0xNCAwVjguMCIgc3Ryb2tlPSIjMTYzMDVDIiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTEyLjMgOC41TDYuMSA2LjlMMy4xIDIuOU0xNS43IDguNUwyMS45IDYuOUwyNC45IDIuOU0xMi4zIDEwLjBMNS40IDkuOUwyLjEgNi45TTE1LjcgMTAuMEwyMi42IDkuOUwyNS45IDYuOU0xMi4zIDExLjhMNS40IDExLjlMMi4xIDE0LjlNMTUuNyAxMS44TDIyLjYgMTEuOUwyNS45IDE0LjlNMTIuMyAxMy4zTDYuMSAxNC45TDMuMSAxOC45TTE1LjcgMTMuM0wyMS45IDE0LjlMMjQuOSAxOC45IiBmaWxsPSJub25lIiBzdHJva2U9IiMxNjMwNUMiIHN0cm9rZS13aWR0aD0iMS4wNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PGNpcmNsZSBjeD0iMTQiIGN5PSIxMC45IiByPSIzLjQiIGZpbGw9IiMxNjMwNUMiLz48Y2lyY2xlIGN4PSIxNCIgY3k9IjE1LjEiIHI9IjIuMyIgZmlsbD0iIzE2MzA1QyIvPjwvc3ZnPg=="
+};
 var react_props_schema_default = {
 	$schema: "https://json-schema.org/draft/2020-12/schema",
 	$id: "https://kubohiroya.github.io/turbowarp-http-server-react/schemas/react-props.schema.json",
@@ -10015,10 +9964,19 @@ function escapeHtmlAttribute(value) {
 var sourceEditorDefinitions = [{
 	editorId: "react-props-source",
 	opcodes: ["reactIsland", "reactIslandHtml"],
-	bindings: [sourceBinding("PROPS_JSON", canonicalBundle("turbowarp-http-server-react", "react-props", react_props_schema_default, {
-		path: "src/island.ts",
-		symbol: "parsePropsJson"
-	}), parsePropsJson)]
+	bindings: [sourceTextBinding({
+		argument: "PROPS_JSON",
+		schemaBundle: extensionSchemaBundle({
+			ownerId: "turbowarp-http-server-react",
+			contractId: "react-props",
+			document: react_props_schema_default,
+			ownerSource: {
+				path: "src/island.ts",
+				symbol: "parsePropsJson"
+			}
+		}),
+		read: parsePropsJson
+	})]
 }].map(({ editorId, opcodes, bindings }) => ({
 	apiVersion: 1,
 	extensionId: extensionConfig.id,
@@ -10031,6 +9989,102 @@ var sourceEditorDefinitions = [{
 		settings: null
 	})
 }));
+//#endregion
+//#region node_modules/.pnpm/@kubohiroya+turbowarp-extension-data-editor@0.13.12_react-dom@18.3.1_react@18.3.1__react@18.3.1/node_modules/@kubohiroya/turbowarp-extension-data-editor/dist/block-editor-registration.js
+var methods = {
+	fixedInputs: "registerFixedInputEditor",
+	schemaBundles: "registerSchemaBundle",
+	sourceEditors: "registerSourceEditor"
+};
+/** Registers at once, and again for each project until disposed. Kinds that the GUI lacks are left out. */
+function startRegistration(scratch, runtime, definitions) {
+	const { gui = {} } = scratch || {};
+	const api = gui.blockEditors;
+	if (!api || api.apiVersion !== 1) return void 0;
+	const kinds = Object.keys(methods).filter((kind) => definitions[kind] && typeof api[methods[kind]] === "function");
+	if (!kinds.length) return void 0;
+	const events = runtime || {};
+	const removers = [];
+	let registered = false;
+	let disposed = false;
+	let between = false;
+	const release = () => {
+		registered = false;
+		for (const remove of removers.splice(0).reverse()) remove();
+	};
+	const read = () => kinds.map((kind) => [methods[kind], definitions[kind]()]);
+	const add = (groups) => {
+		registered = true;
+		try {
+			for (const [method, group] of groups) for (const definition of group) {
+				const remove = api[method](definition);
+				if (typeof remove !== "function") throw new TypeError("Invalid block editor registration disposer.");
+				removers.push(remove);
+			}
+		} catch (error) {
+			release();
+			throw error;
+		}
+	};
+	const register = () => {
+		if (!disposed && !registered) add(read());
+	};
+	const refresh = () => {
+		if (disposed || between) return;
+		const groups = read();
+		release();
+		add(groups);
+	};
+	const restore = () => {
+		between = false;
+		try {
+			register();
+		} catch (error) {
+			console.error("Block editors were not registered again:", error);
+		}
+	};
+	const suspend = () => {
+		between = true;
+		release();
+	};
+	const dispose = () => {
+		if (disposed) return;
+		disposed = true;
+		if (events.off) {
+			events.off("RUNTIME_DISPOSED", suspend);
+			events.off("PROJECT_LOADED", restore);
+		}
+		release();
+	};
+	try {
+		register();
+		if (events.on) {
+			events.on("RUNTIME_DISPOSED", suspend);
+			events.on("PROJECT_LOADED", restore);
+		}
+	} catch (error) {
+		dispose();
+		throw error;
+	}
+	return {
+		register,
+		refresh,
+		betweenProjects: () => between,
+		dispose
+	};
+}
+/**
+* Registers fixed-input, JSON argument and source editors together, and again for each project,
+* until disposed. An extension that does this itself must stop, or its editors are registered
+* twice. Returns `undefined` when the GUI has none of the given kinds.
+*/
+function registerBlockEditors(scratch, runtime, definitions) {
+	const registration = startRegistration(scratch, runtime, definitions);
+	return registration && {
+		refresh: registration.refresh,
+		dispose: registration.dispose
+	};
+}
 var block_definitions_default = {
 	extensionName: "TurboWarp React Islands",
 	blocks: [
@@ -10105,10 +10159,10 @@ var blockDefinitions = block_definitions_default.blocks;
 var TurboWarpHttpServerReactExtension = class {
 	constructor() {
 		this.registry = new ComponentRegistry();
-		this.unregisterSourceEditors = registerSourceEditors(Scratch, sourceEditorDefinitions);
+		this.sourceEditors = registerBlockEditors(Scratch, Scratch.vm?.runtime, { sourceEditors: () => sourceEditorDefinitions });
 	}
 	dispose() {
-		this.unregisterSourceEditors();
+		this.sourceEditors?.dispose();
 	}
 	getInfo() {
 		return {
